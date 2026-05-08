@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Adivina el número</title>
+  </head>
+  <body>
+    <h1>Adivina el número</h1>
+    <div class="dificultad-container">
+      <button class="btn-dif" data-rango="50">Fácil (1-50)</button>
+      <button class="btn-dif active" data-rango="100">Medio (1-100)</button>
+      <button class="btn-dif" data-rango="500">Difícil (1-500)</button>
+    </div>
+
+    <p id="instrucciones">Rango actual: 1 a 100</p>
+    <input type="number" id="numero" />
+    <button id="adivinar">Adivinar</button>
+    <p id="mensaje"></p>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
